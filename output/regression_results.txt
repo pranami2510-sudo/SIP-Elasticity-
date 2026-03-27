@@ -1,0 +1,321 @@
+SIP ELASTICITY REGRESSION RESULTS
+================================
+
+Model 1
+-------
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             AUM_Growth   R-squared:                       0.391
+Model:                            OLS   Adj. R-squared:                  0.382
+Method:                 Least Squares   F-statistic:                     45.59
+Date:                Fri, 27 Mar 2026   Prob (F-statistic):           3.33e-09
+Time:                        16:14:46   Log-Likelihood:                 150.00
+No. Observations:                  73   AIC:                            -296.0
+Df Residuals:                      71   BIC:                            -291.4
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0397      0.005      8.740      0.000       0.031       0.049
+Drawdown       0.4835      0.072      6.752      0.000       0.341       0.626
+==============================================================================
+Omnibus:                       14.953   Durbin-Watson:                   1.362
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               29.078
+Skew:                           0.660   Prob(JB):                     4.85e-07
+Kurtosis:                       5.796   Cond. No.                         19.5
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Robust HC3 Standard Errors
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             AUM_Growth   R-squared:                       0.391
+Model:                            OLS   Adj. R-squared:                  0.382
+Method:                 Least Squares   F-statistic:                     5.920
+Date:                Fri, 27 Mar 2026   Prob (F-statistic):             0.0175
+Time:                        16:14:46   Log-Likelihood:                 150.00
+No. Observations:                  73   AIC:                            -296.0
+Df Residuals:                      71   BIC:                            -291.4
+Df Model:                           1                                         
+Covariance Type:                  HC3                                         
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0397      0.006      6.956      0.000       0.029       0.051
+Drawdown       0.4835      0.199      2.433      0.015       0.094       0.873
+==============================================================================
+Omnibus:                       14.953   Durbin-Watson:                   1.362
+Prob(Omnibus):                  0.001   Jarque-Bera (JB):               29.078
+Skew:                           0.660   Prob(JB):                     4.85e-07
+Kurtosis:                       5.796   Cond. No.                         19.5
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+Breusch-Pagan p-value: 0.000002 | Durbin-Watson: 1.3621
+
+Model 2
+-------
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             AUM_Growth   R-squared:                       0.394
+Model:                            OLS   Adj. R-squared:                  0.376
+Method:                 Least Squares   F-statistic:                     22.72
+Date:                Fri, 27 Mar 2026   Prob (F-statistic):           2.49e-08
+Time:                        16:14:46   Log-Likelihood:                 150.16
+No. Observations:                  73   AIC:                            -294.3
+Df Residuals:                      70   BIC:                            -287.4
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+=====================================================================================
+                        coef    std err          t      P>|t|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+const                 0.0384      0.005      7.337      0.000       0.028       0.049
+Drawdown              0.4960      0.076      6.564      0.000       0.345       0.647
+Drawdown_Duration     0.0006      0.001      0.541      0.590      -0.002       0.003
+==============================================================================
+Omnibus:                       15.562   Durbin-Watson:                   1.370
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               29.910
+Skew:                           0.700   Prob(JB):                     3.20e-07
+Kurtosis:                       5.806   Cond. No.                         94.1
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Robust HC3 Standard Errors
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             AUM_Growth   R-squared:                       0.394
+Model:                            OLS   Adj. R-squared:                  0.376
+Method:                 Least Squares   F-statistic:                     4.095
+Date:                Fri, 27 Mar 2026   Prob (F-statistic):             0.0208
+Time:                        16:14:46   Log-Likelihood:                 150.16
+No. Observations:                  73   AIC:                            -294.3
+Df Residuals:                      70   BIC:                            -287.4
+Df Model:                           2                                         
+Covariance Type:                  HC3                                         
+=====================================================================================
+                        coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+const                 0.0384      0.005      8.524      0.000       0.030       0.047
+Drawdown              0.4960      0.223      2.228      0.026       0.060       0.932
+Drawdown_Duration     0.0006      0.001      0.458      0.647      -0.002       0.003
+==============================================================================
+Omnibus:                       15.562   Durbin-Watson:                   1.370
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               29.910
+Skew:                           0.700   Prob(JB):                     3.20e-07
+Kurtosis:                       5.806   Cond. No.                         94.1
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+Breusch-Pagan p-value: 0.000018 | Durbin-Watson: 1.3702
+
+Model 3
+-------
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             AUM_Growth   R-squared:                       0.393
+Model:                            OLS   Adj. R-squared:                  0.376
+Method:                 Least Squares   F-statistic:                     22.36
+Date:                Fri, 27 Mar 2026   Prob (F-statistic):           3.26e-08
+Time:                        16:14:46   Log-Likelihood:                 147.63
+No. Observations:                  72   AIC:                            -289.3
+Df Residuals:                      69   BIC:                            -282.4
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+==================================================================================
+                     coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------
+const              0.0375      0.006      6.201      0.000       0.025       0.050
+Drawdown           0.4595      0.084      5.486      0.000       0.292       0.627
+Lag_AUM_Growth     0.0626      0.108      0.579      0.565      -0.153       0.278
+==============================================================================
+Omnibus:                       12.904   Durbin-Watson:                   1.319
+Prob(Omnibus):                  0.002   Jarque-Bera (JB):               25.728
+Skew:                           0.534   Prob(JB):                     2.59e-06
+Kurtosis:                       5.727   Cond. No.                         32.1
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Robust HC3 Standard Errors
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             AUM_Growth   R-squared:                       0.393
+Model:                            OLS   Adj. R-squared:                  0.376
+Method:                 Least Squares   F-statistic:                     7.173
+Date:                Fri, 27 Mar 2026   Prob (F-statistic):            0.00148
+Time:                        16:14:46   Log-Likelihood:                 147.63
+No. Observations:                  72   AIC:                            -289.3
+Df Residuals:                      69   BIC:                            -282.4
+Df Model:                           2                                         
+Covariance Type:                  HC3                                         
+==================================================================================
+                     coef    std err          z      P>|z|      [0.025      0.975]
+----------------------------------------------------------------------------------
+const              0.0375      0.012      3.179      0.001       0.014       0.061
+Drawdown           0.4595      0.287      1.600      0.110      -0.103       1.022
+Lag_AUM_Growth     0.0626      0.186      0.337      0.736      -0.301       0.426
+==============================================================================
+Omnibus:                       12.904   Durbin-Watson:                   1.319
+Prob(Omnibus):                  0.002   Jarque-Bera (JB):               25.728
+Skew:                           0.534   Prob(JB):                     2.59e-06
+Kurtosis:                       5.727   Cond. No.                         32.1
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+Breusch-Pagan p-value: 0.000000 | Durbin-Watson: 1.3192
+
+Model 4
+-------
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             AUM_Growth   R-squared:                       0.527
+Model:                            OLS   Adj. R-squared:                  0.513
+Method:                 Least Squares   F-statistic:                     38.96
+Date:                Fri, 27 Mar 2026   Prob (F-statistic):           4.25e-12
+Time:                        16:14:46   Log-Likelihood:                 159.21
+No. Observations:                  73   AIC:                            -312.4
+Df Residuals:                      70   BIC:                            -305.5
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+=================================================================================
+                    coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------
+const             0.0307      0.005      6.797      0.000       0.022       0.040
+Drawdown          0.3410      0.071      4.796      0.000       0.199       0.483
+Market_Return     0.3227      0.072      4.480      0.000       0.179       0.466
+==============================================================================
+Omnibus:                        4.487   Durbin-Watson:                   1.936
+Prob(Omnibus):                  0.106   Jarque-Bera (JB):                5.251
+Skew:                           0.150   Prob(JB):                       0.0724
+Kurtosis:                       4.279   Cond. No.                         26.4
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Robust HC3 Standard Errors
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             AUM_Growth   R-squared:                       0.527
+Model:                            OLS   Adj. R-squared:                  0.513
+Method:                 Least Squares   F-statistic:                     9.072
+Date:                Fri, 27 Mar 2026   Prob (F-statistic):           0.000314
+Time:                        16:14:46   Log-Likelihood:                 159.21
+No. Observations:                  73   AIC:                            -312.4
+Df Residuals:                      70   BIC:                            -305.5
+Df Model:                           2                                         
+Covariance Type:                  HC3                                         
+=================================================================================
+                    coef    std err          z      P>|z|      [0.025      0.975]
+---------------------------------------------------------------------------------
+const             0.0307      0.008      3.965      0.000       0.016       0.046
+Drawdown          0.3410      0.214      1.596      0.110      -0.078       0.760
+Market_Return     0.3227      0.195      1.658      0.097      -0.059       0.704
+==============================================================================
+Omnibus:                        4.487   Durbin-Watson:                   1.936
+Prob(Omnibus):                  0.106   Jarque-Bera (JB):                5.251
+Skew:                           0.150   Prob(JB):                       0.0724
+Kurtosis:                       4.279   Cond. No.                         26.4
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+Breusch-Pagan p-value: 0.000000 | Durbin-Watson: 1.9357
+
+Structural Break
+----------------
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             AUM_Growth   R-squared:                       0.487
+Model:                            OLS   Adj. R-squared:                  0.465
+Method:                 Least Squares   F-statistic:                     21.84
+Date:                Fri, 27 Mar 2026   Prob (F-statistic):           4.71e-10
+Time:                        16:14:46   Log-Likelihood:                 156.27
+No. Observations:                  73   AIC:                            -304.5
+Df Residuals:                      69   BIC:                            -295.4
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+============================================================================================
+                               coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------------------
+const                        0.0664      0.039      1.712      0.091      -0.011       0.144
+Drawdown                     0.8856      0.190      4.659      0.000       0.506       1.265
+Post_COVID                  -0.0309      0.039     -0.792      0.431      -0.109       0.047
+Interaction_DD_PostCOVID    -0.5648      0.207     -2.735      0.008      -0.977      -0.153
+==============================================================================
+Omnibus:                        6.148   Durbin-Watson:                   1.449
+Prob(Omnibus):                  0.046   Jarque-Bera (JB):                6.219
+Skew:                           0.432   Prob(JB):                       0.0446
+Kurtosis:                       4.139   Cond. No.                         114.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+Robust HC3 Standard Errors
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:             AUM_Growth   R-squared:                       0.487
+Model:                            OLS   Adj. R-squared:                  0.465
+Method:                 Least Squares   F-statistic:                     5.408
+Date:                Fri, 27 Mar 2026   Prob (F-statistic):            0.00212
+Time:                        16:14:46   Log-Likelihood:                 156.27
+No. Observations:                  73   AIC:                            -304.5
+Df Residuals:                      69   BIC:                            -295.4
+Df Model:                           3                                         
+Covariance Type:                  HC3                                         
+============================================================================================
+                               coef    std err          z      P>|z|      [0.025      0.975]
+--------------------------------------------------------------------------------------------
+const                        0.0664      0.043      1.527      0.127      -0.019       0.152
+Drawdown                     0.8856      0.320      2.772      0.006       0.259       1.512
+Post_COVID                  -0.0309      0.044     -0.707      0.480      -0.117       0.055
+Interaction_DD_PostCOVID    -0.5648      0.354     -1.596      0.110      -1.258       0.129
+==============================================================================
+Omnibus:                        6.148   Durbin-Watson:                   1.449
+Prob(Omnibus):                  0.046   Jarque-Bera (JB):                6.219
+Skew:                           0.432   Prob(JB):                       0.0446
+Kurtosis:                       4.139   Cond. No.                         114.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+Breusch-Pagan p-value: 0.001883 | Durbin-Watson: 1.4490
+
+Scenario Simulation
+-------------------
+   Scenario  Drawdown  Predicted_AUM_Growth
+10% decline      -0.1             -0.008607
+20% decline      -0.2             -0.056959
+30% decline      -0.3             -0.105312
+
+SIP Elasticity Research Note
+===========================
+
+Indian retail equity mutual-fund flows show a procyclical relation to market stress in the baseline model.
+Estimated cancellation elasticity (beta on drawdown) is 0.4835 with p-value 0.0000.
+
+Regime behavior indicates:
+- Correction regime average AUM growth: 0.1838%
+- Bear market regime average AUM growth: -7.0081%
+- Crisis regime average AUM growth: nan%
+
+Interpretation: if drawdowns materially reduce AUM growth, retail investors demonstrate positive cancellation elasticity, weakening the stabilizing role of SIP flows.
+Post-COVID structural break test: interaction elasticity -0.5648 (p=0.0079).
+A significant interaction implies a regime shift in investor sensitivity after Apr-2020.
+
+Portfolio implication: structurally stable SIP behavior can dampen selloffs, while high cancellation elasticity can amplify drawdown persistence through weaker incremental bid support.
