@@ -9,7 +9,7 @@ Dep. Variable:             AUM_Growth   R-squared:                       0.391
 Model:                            OLS   Adj. R-squared:                  0.382
 Method:                 Least Squares   F-statistic:                     45.59
 Date:                Fri, 27 Mar 2026   Prob (F-statistic):           3.33e-09
-Time:                        16:14:46   Log-Likelihood:                 150.00
+Time:                        18:14:38   Log-Likelihood:                 150.00
 No. Observations:                  73   AIC:                            -296.0
 Df Residuals:                      71   BIC:                            -291.4
 Df Model:                           1                                         
@@ -36,7 +36,7 @@ Dep. Variable:             AUM_Growth   R-squared:                       0.391
 Model:                            OLS   Adj. R-squared:                  0.382
 Method:                 Least Squares   F-statistic:                     5.920
 Date:                Fri, 27 Mar 2026   Prob (F-statistic):             0.0175
-Time:                        16:14:46   Log-Likelihood:                 150.00
+Time:                        18:14:38   Log-Likelihood:                 150.00
 No. Observations:                  73   AIC:                            -296.0
 Df Residuals:                      71   BIC:                            -291.4
 Df Model:                           1                                         
@@ -66,7 +66,7 @@ Dep. Variable:             AUM_Growth   R-squared:                       0.394
 Model:                            OLS   Adj. R-squared:                  0.376
 Method:                 Least Squares   F-statistic:                     22.72
 Date:                Fri, 27 Mar 2026   Prob (F-statistic):           2.49e-08
-Time:                        16:14:46   Log-Likelihood:                 150.16
+Time:                        18:14:38   Log-Likelihood:                 150.16
 No. Observations:                  73   AIC:                            -294.3
 Df Residuals:                      70   BIC:                            -287.4
 Df Model:                           2                                         
@@ -94,7 +94,7 @@ Dep. Variable:             AUM_Growth   R-squared:                       0.394
 Model:                            OLS   Adj. R-squared:                  0.376
 Method:                 Least Squares   F-statistic:                     4.095
 Date:                Fri, 27 Mar 2026   Prob (F-statistic):             0.0208
-Time:                        16:14:46   Log-Likelihood:                 150.16
+Time:                        18:14:38   Log-Likelihood:                 150.16
 No. Observations:                  73   AIC:                            -294.3
 Df Residuals:                      70   BIC:                            -287.4
 Df Model:                           2                                         
@@ -125,7 +125,7 @@ Dep. Variable:             AUM_Growth   R-squared:                       0.393
 Model:                            OLS   Adj. R-squared:                  0.376
 Method:                 Least Squares   F-statistic:                     22.36
 Date:                Fri, 27 Mar 2026   Prob (F-statistic):           3.26e-08
-Time:                        16:14:46   Log-Likelihood:                 147.63
+Time:                        18:14:38   Log-Likelihood:                 147.63
 No. Observations:                  72   AIC:                            -289.3
 Df Residuals:                      69   BIC:                            -282.4
 Df Model:                           2                                         
@@ -153,7 +153,7 @@ Dep. Variable:             AUM_Growth   R-squared:                       0.393
 Model:                            OLS   Adj. R-squared:                  0.376
 Method:                 Least Squares   F-statistic:                     7.173
 Date:                Fri, 27 Mar 2026   Prob (F-statistic):            0.00148
-Time:                        16:14:46   Log-Likelihood:                 147.63
+Time:                        18:14:38   Log-Likelihood:                 147.63
 No. Observations:                  72   AIC:                            -289.3
 Df Residuals:                      69   BIC:                            -282.4
 Df Model:                           2                                         
@@ -184,7 +184,7 @@ Dep. Variable:             AUM_Growth   R-squared:                       0.527
 Model:                            OLS   Adj. R-squared:                  0.513
 Method:                 Least Squares   F-statistic:                     38.96
 Date:                Fri, 27 Mar 2026   Prob (F-statistic):           4.25e-12
-Time:                        16:14:46   Log-Likelihood:                 159.21
+Time:                        18:14:38   Log-Likelihood:                 159.21
 No. Observations:                  73   AIC:                            -312.4
 Df Residuals:                      70   BIC:                            -305.5
 Df Model:                           2                                         
@@ -212,7 +212,7 @@ Dep. Variable:             AUM_Growth   R-squared:                       0.527
 Model:                            OLS   Adj. R-squared:                  0.513
 Method:                 Least Squares   F-statistic:                     9.072
 Date:                Fri, 27 Mar 2026   Prob (F-statistic):           0.000314
-Time:                        16:14:46   Log-Likelihood:                 159.21
+Time:                        18:14:38   Log-Likelihood:                 159.21
 No. Observations:                  73   AIC:                            -312.4
 Df Residuals:                      70   BIC:                            -305.5
 Df Model:                           2                                         
@@ -243,7 +243,7 @@ Dep. Variable:             AUM_Growth   R-squared:                       0.487
 Model:                            OLS   Adj. R-squared:                  0.465
 Method:                 Least Squares   F-statistic:                     21.84
 Date:                Fri, 27 Mar 2026   Prob (F-statistic):           4.71e-10
-Time:                        16:14:46   Log-Likelihood:                 156.27
+Time:                        18:14:38   Log-Likelihood:                 156.27
 No. Observations:                  73   AIC:                            -304.5
 Df Residuals:                      69   BIC:                            -295.4
 Df Model:                           3                                         
@@ -272,7 +272,7 @@ Dep. Variable:             AUM_Growth   R-squared:                       0.487
 Model:                            OLS   Adj. R-squared:                  0.465
 Method:                 Least Squares   F-statistic:                     5.408
 Date:                Fri, 27 Mar 2026   Prob (F-statistic):            0.00212
-Time:                        16:14:46   Log-Likelihood:                 156.27
+Time:                        18:14:38   Log-Likelihood:                 156.27
 No. Observations:                  73   AIC:                            -304.5
 Df Residuals:                      69   BIC:                            -295.4
 Df Model:                           3                                         

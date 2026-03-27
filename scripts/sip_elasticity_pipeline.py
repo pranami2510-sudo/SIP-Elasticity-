@@ -8,6 +8,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import statsmodels.api as sm
+from statsmodels.graphics.gofplots import qqplot
 from statsmodels.stats.diagnostic import het_breuschpagan
 from statsmodels.stats.stattools import durbin_watson
 
@@ -353,7 +354,77 @@ def run_ols(df: pd.DataFrame, y_col: str, x_cols: List[str]) -> Optional[dict]:
         "dw_stat": dw_stat,
         "nobs": int(fit.nobs),
         "x_cols": x_cols,
+        "model_df": model_df,
     }
+
+
+def _save_actual_vs_fitted_and_residuals(
+    model_name: str, fit, model_df: pd.DataFrame, y_col: str, charts_dir: Path
+) -> None:
+    y_true = model_df[y_col]
+    y_hat = fit.fittedvalues
+    resid = fit.resid
+
+    fig, axes = plt.subplots(1, 3, figsize=(17, 5.2))
+
+    axes[0].scatter(y_true, y_hat, alpha=0.72, color="#1B5E8C")
+    lim_low = min(y_true.min(), y_hat.min())
+    lim_high = max(y_true.max(), y_hat.max())
+    axes[0].plot([lim_low, lim_high], [lim_low, lim_high], linestyle="--", color="#B22222")
+    axes[0].set_title(f"{model_name}: Actual vs Fitted")
+    axes[0].set_xlabel("Actual AUM Growth")
+    axes[0].set_ylabel("Fitted AUM Growth")
+
+    axes[1].scatter(y_hat, resid, alpha=0.72, color="#2D6A4F")
+    axes[1].axhline(0, color="#B22222", linestyle="--", linewidth=1.0)
+    axes[1].set_title(f"{model_name}: Residuals vs Fitted")
+    axes[1].set_xlabel("Fitted AUM Growth")
+    axes[1].set_ylabel("Residual")
+
+    axes[2].hist(resid, bins=18, color="#5A189A", alpha=0.82)
+    axes[2].set_title(f"{model_name}: Residual Distribution")
+    axes[2].set_xlabel("Residual")
+    axes[2].set_ylabel("Frequency")
+
+    fig.tight_layout()
+    slug = model_name.lower().replace(" ", "_")
+    fig.savefig(charts_dir / f"fit_{slug}_diagnostics.png", dpi=180)
+    plt.close(fig)
+
+
+def _save_partial_plots(model_name: str, fit, charts_dir: Path) -> None:
+    # Partial regression plots are the closest visual to full multivariate fits per regressor.
+    fig = plt.figure(figsize=(6.8 * len(fit.model.exog_names[1:]), 5.6))
+    sm.graphics.plot_partregress_grid(fit, fig=fig)
+    fig.suptitle(f"{model_name}: Partial Regression Plots", y=1.02)
+    fig.tight_layout()
+    slug = model_name.lower().replace(" ", "_")
+    fig.savefig(charts_dir / f"fit_{slug}_partial_regression.png", dpi=180, bbox_inches="tight")
+    plt.close(fig)
+
+
+def _save_qq_plot(model_name: str, fit, charts_dir: Path) -> None:
+    fig = plt.figure(figsize=(6.8, 5.6))
+    ax = fig.add_subplot(111)
+    qqplot(fit.resid, line="s", ax=ax)
+    ax.set_title(f"{model_name}: Residual Q-Q Plot")
+    fig.tight_layout()
+    slug = model_name.lower().replace(" ", "_")
+    fig.savefig(charts_dir / f"fit_{slug}_qqplot.png", dpi=180)
+    plt.close(fig)
+
+
+def save_model_fit_charts(
+    reg_results: Dict[str, Optional[dict]], charts_dir: Path, y_col: str = "AUM_Growth"
+) -> None:
+    for model_name, result in reg_results.items():
+        if result is None:
+            continue
+        fit = result["fit"]
+        model_df = result["model_df"]
+        _save_actual_vs_fitted_and_residuals(model_name, fit, model_df, y_col, charts_dir)
+        _save_partial_plots(model_name, fit, charts_dir)
+        _save_qq_plot(model_name, fit, charts_dir)
 
 
 def collect_regression_metrics(model_name: str, result: dict) -> pd.DataFrame:
@@ -729,6 +800,7 @@ def main() -> None:
     )
 
     save_charts(model_df, CHARTS_DIR)
+    save_model_fit_charts(reg_results, CHARTS_DIR, y_col="AUM_Growth")
     summary_tables = generate_summary_tables(model_df, regression_table)
     scenarios = scenario_simulation(model_1)
     research_note = generate_research_note(model_df, reg_results)
